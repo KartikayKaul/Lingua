@@ -24,3 +24,4 @@ It demonstrates how much can be achieved using just core web technologies — se
 
 - **Single Inline Script**
   - Minimal inline JavaScript used **only** for login/signup modal toggle — the rest is fully CSS-driven  
+
